@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Digital Showroom</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/core.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-body">
+  <div class="auth-card">
+    <a href="../index.html" class="back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        Back to Apple
+    </a>
+    <div class="brand-logo" style="margin-bottom: 20px;">
+      <h2 style="font-weight: 700; letter-spacing: -1px;">Digital Showroom</h2>
+    </div>
+    <h1>Sign in to Your Account</h1>
+    <p class="sub-text">Use your student email or account ID.</p>
+    
+    <form onsubmit="return false;">
+      <div class="mb-4">
+        <label class="form-label">Email Address</label>
+        <input type="email" class="form-control" placeholder="example@student.ac.id" required>
+      </div>
+      <div class="mb-4">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" placeholder="••••••••" required>
+      </div>
+      <button type="submit" class="btn-apple">Sign In</button>
+    </form>
+
+    <div class="divider">or</div>
+    
+    <button class="btn-google">
+      <svg width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.2l6.8-6.8C35.6 2.2 30.1 0 24 0 14.7 0 6.7 5.5 2.9 13.5l7.9 6.1C12.5 13.3 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.9 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.9c-.6 3-2.3 5.5-4.9 7.2l7.6 5.9c4.4-4.1 7.3-10.2 7.3-17.1z"/><path fill="#FBBC05" d="M10.8 28.4c-.5-1.5-.8-3.1-.8-4.9s.3-3.4.8-4.9L2.9 12.5C1.1 16 0 19.9 0 24s1.1 8 2.9 11.5l7.9-7.1z"/><path fill="#34A853" d="M24 48c6.1 0 11.2-2 14.9-5.5l-7.6-5.9c-2 1.4-4.6 2.2-7.3 2.2-6.2 0-11.5-4.2-13.4-9.9l-7.9 6.1C6.7 42.5 14.7 48 24 48z"/></svg>
+      Continue with Google
+    </button>
+
+    <div class="footer-links">
+      New here? <a href="signup.html">Create an Account</a><br><br>
+      <a href="#">Forgot password?</a>
+      <p class="mt-4" style="font-size: 11px; opacity: 0.5;">Dibuat oleh ISA ALI ARRUMY (24.83.1056)</p>
+    </div>
+  </div>
+</body>
+</html>
